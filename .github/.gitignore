@@ -1,8 +1,0 @@
-node_modules/
-android/
-.gradle/
-build/
-*.jks
-*.keystore
-keystore_b64.txt
-.DS_Store
